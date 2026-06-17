@@ -219,7 +219,7 @@ MIT
 
 ## 👤 Autor
 
-Criado para Coelho Papéis de Parede
+
 
 ---
 
