@@ -1,0 +1,20 @@
+version: '3.8'
+
+services:
+  scraper-bot:
+    build: .
+    container_name: scraper-bot-coelho
+    ports:
+      - "8000:8000"
+    environment:
+      - OPENAI_API_KEY=${OPENAI_API_KEY}
+      - ENVIRONMENT=production
+    volumes:
+      - .:/app
+    networks:
+      - scraper-network
+    restart: unless-stopped
+
+networks:
+  scraper-network:
+    driver: bridge
